@@ -23,8 +23,7 @@
 ..[[Java|Java API]]<br>
 ..[[C#|CSharp API]]<br>
 ..[[Ruby|Ruby API]]<br>
-External Support<br>
-..[node.js](https://github.com/mah0x211/node-clearsilver)<br>
+..[node.js](https://github.com/mah0x211/node-clearsilver)  (external) <br> 
 
 ****
 
