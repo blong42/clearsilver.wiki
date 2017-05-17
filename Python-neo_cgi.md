@@ -17,7 +17,7 @@ Converts a string from a URL-escaped form into a normal form.
 Converts a string into a properly html-escaped string. For example, by converting `"` to `&quot;` and `>` to `&gt;`
 
 `STRING:text2html(STRING:a_string)`<br>
-Parses plain text and attempts to make it nicely turn into HTML. It tries to find paragraph boundaries and make them <p>, and turn URLs into links, etc.
+Parses plain text and attempts to make it nicely turn into HTML. It tries to find paragraph boundaries and make them, and turn URLs into links, etc.
 
 `IgnoreEmptyFormVars(INT:enable)`<br>
 Causes form variables equal to the empty string not to be placed in the HDF dataset. For example:
