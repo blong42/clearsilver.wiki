@@ -16,5 +16,6 @@ __Advanced features__. Built in support for advanced features such as gzip compr
 
 ## How can I learn more?
 
-The Clearsilver [[Overview]] explains both the [[theory of operation]] for Clearsilver itself, the C-api, and the extension module APIs.
-
+* See [[Overview]] for deeper explanation 
+* See [[Motivation]] for more reasons to use Clearsilver
+* See [[API]] to see how clearsilver integrates with host languages
