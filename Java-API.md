@@ -29,7 +29,7 @@ public class HDF {
                                                             //   hdfpath is a dotted path of the form "A.B.C".
       void setValue(String hdfpath, String newValue)        // Adds a string value to the HDF dataset.
       void removeTree(String hdfpath)                       // Remove all nodes of the HDF subtree at hdfpath
-      void setSymLink(String hdfpathSrc, hdfpathDest)       // Links the src hdfpath to the dest
+      void setSymLink(String hdfpathSrc, string hdfpathDest)// Links the src hdfpath to the dest
       void exportDate(String hdfpath,                       // Export Java date to an HDF tree using the specified
             TimeZone timeZone, Date date)                   //   timeZone. Matches the output of the C CGIKit's 
                                                             //   export_date* functions. (see below for output)
