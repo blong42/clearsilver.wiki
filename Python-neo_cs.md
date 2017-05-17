@@ -2,7 +2,8 @@
 
 ```python
 def CS():
-    "Instantiates a CS_OBJECT directly. If you use the CGI Kit, it handles this detail for you."
+    """Instantiates a CS_OBJECT directly. If you use the CGI Kit, 
+       it handles this detail for you."""
 
 class CS_OBJECT:
     def parseFile(STRING:filename):
