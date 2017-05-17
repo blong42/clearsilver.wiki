@@ -25,6 +25,7 @@
 ..[[C#|CSharp API]]<br>
 ..[[Ruby|Ruby API]]<br>
 ..[node.js](https://github.com/mah0x211/node-clearsilver)  (external) <br> 
+..[PHP](http://www.geodata.soton.ac.uk/software/php_clearsilver/)<br>
 
 ****
 
