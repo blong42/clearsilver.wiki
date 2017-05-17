@@ -7,8 +7,8 @@ There is one overriding goal of any HTML template system. That goal is to suppor
 Robust HTML Template systems can loosely be categorized into the following three styles: code in template, callback in template, and dataset driven template. Here is a breakdown of some template systems and which categories their common programming models fall into:
 
 <table>
-<tr><td>Code in Template</td><td>Callback/Code in Template</td><td>Dataset driven Template</td></tr>
-<tr><Td>Custom Language</td><td>PHP, ColdFusion</td></tr>	 	 
+<tr><Td></td><td>Code in Template</td><td>Callback/Code in Template</td><td>Dataset driven Template</td></tr>
+<tr><Td>Custom Language</td><td>PHP, ColdFusion</td><td></td><td></td></tr>	 	 
 <tr><td>Java</td><td></td><td>	JSP </td><td>	Velocity, WebMacro</td></tr>
 <tr><td>Perl</td><td></td> 	Mason, Embperl, Apache::ASP</td><td>	HTML::Template, Template Toolkit</td></tr>
 <tr><td>Python</td><td></td><td>	 	Cheetah, PSP</td><td>	AHTS, htmltmpl, empy, cubictemp</td></tr>
