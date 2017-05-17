@@ -9,9 +9,9 @@ class CS_OBJECT:
     def parseFile(STRING:filename):
         "parses a CS template file and adds it to the parse syntax tree."
 
-class String: 
-    def parseStr(STRING:a_string):
+    def parseStr(STRING:a_string): STRING
         "Parses a string, and adds it to the parse syntax tree."
-    def render():
+
+    def render(): STRING
         "Renders the current syntax tree to a string."
 ```
