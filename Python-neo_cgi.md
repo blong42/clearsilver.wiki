@@ -24,9 +24,10 @@ Causes form variables equal to the empty string not to be placed in the HDF data
 
 `exportDate(HDF:dataset,STRING:hdf_path_prefix, STRING:timezone_name, INT:time_t)`<br>
 Exports a time_t date value into HDF in a structured form so you can render it into a webpage later.
-update()
-
-This is only necessary in PyApache in non-single Python interpreter mode. If you are using an embedded Python interpreter which continues to be reloaded every page, then update reinstalls the "fake" modules neo_util, and neo_cs. This is necessary because on interpreter restart the modules are kept loaded, but their init functions are not re-run.
 
 `CGI_OBJECT:CGI()`<br>
 This creates a CGI object, with it's embedded CS and HDF objects. This also parses the enviroment variables and thus the CGI form data present in those variables. It does NOT parse standard input for HTTP POST data. That happens when you call "parse" on the CGI_OBJECT
+
+`update()`<br>
+This causes the Clearsilver native library to re-register `neo_util` and `neo_cs` with the Python interpreter. This function is only necessary in PyApache when you are using an embedded Python interpreter which is _reset_ every page. This is necessary because on interpreter restart the modules are kept loaded, but their init functions are not re-run.
+
