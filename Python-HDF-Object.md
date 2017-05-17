@@ -72,7 +72,7 @@ These functions allow you to access the attributes which can be attached to any 
 
 `setAttr` allows you to set an attribute on that node.
 
-See the HDF dataset documentation to get a more thorough description of attributes. 
+See the [[HDF dataset]] documentation to get a more thorough description of attributes. 
 
 ```
   def child(): HDF_DATASET
