@@ -2,6 +2,8 @@
 [[Motivation]]<br>
 [Discussion](https://groups.yahoo.com/neo/groups/clearsilver/conversations/messages) @ Yahoo Groups<br>
 
+[[Clearsilver cs XSLT|vs XSLT]]<br>
+[[Clearsilver vs PHP|vs PHP]]<br>
 ****
 
 [[Overview]]<br>
@@ -30,5 +32,3 @@
 [[Tools]]<br>
 ..[[odb.py]]<br>
 [[Success Stories]]<br>
-[[Clearsilver cs XSLT|vs XSLT]]<br>
-[[Clearsilver vs PHP|vs PHP]]<br>
