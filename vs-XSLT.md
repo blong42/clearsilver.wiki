@@ -2,7 +2,9 @@
 
 ClearSilver is similar to XML/XSLT in many ways. They both help separate presentation from application logic, they both can be used independently to render templated static pages, or with a programming language to render dynamic pages. They are both available when programming in a variety of different languages, including C,C++,Perl, Python, and Java.
 
-However, while ClearSilver has many of XML/XSLT's capabilities, it provides them through extremely simple mechanisms, instead of XML/XSLT's overwhelming complexity. One of the biggest benefits of ClearSilver is that unlike XSLT, its template syntax is a true HTML superset like PHP,ASP and other template systems. XSLT requires your XSL and HTML to be well-formed XML, which makes some HTML pages impossible to render correctly, and others extremely hard to express.
+However, while ClearSilver has many of XML/XSLT's capabilities, it provides them through extremely simple mechanisms, instead of XML/XSLT's overwhelming complexity. 
+
+Another benefit of ClearSilver is that unlike XSLT, it does not require a well-formed XML document. XSLT requires your XSL and HTML to be well-formed XML, which makes it ill-suited to templating other types of files, such as source-code-files or text email templates, because reserved HTML characters such as `<>&` need to be escaped into `&lt;`, `&gt;`, and `&amp;`.
 
 ## 1. Hello Users
 
