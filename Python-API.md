@@ -9,5 +9,6 @@ There is only one python module actually built with ClearSilver (neo_cgi), but i
 ## API Reference
 
 * [[neo_cgi|Python neo_cgi]] - Clearsilver CGI Kit and HDF functions
+  * [[HDF Object|Python HDF Object]]
 * [[neo_cs|Python neo_cs]] - Clearsilver Templates
 * [[neo_util|Python neo_util]] - Clearsilver Helpers
