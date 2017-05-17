@@ -1,4 +1,4 @@
-## Clearsilver dataset and HDF Files
+### Clearsilver dataset and HDF Files
 
 It is often convenient to load elements of a dataset from disk. Normally data is loaded from a ClearSilver file format called HDF, although it could easily be loaded from XML or another format. HDF stands for Hierarchical Data Format (yes, another HDF). It supports two different syntax for representing the dataset hierarchy which can be intermixed arbitrarily. The first is a simple dotted path scheme:
 
