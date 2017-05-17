@@ -8,13 +8,13 @@ neo_cgi contains the Clearsilver CGI Kit functionality. It handles functions suc
 this causes the Clearsilver CGI kit to go THROUGH the python objects for input, output, etc. If you don't call this, then it'll use the low-level C standard in/out, etc. If you are going to use the Python standard out, then you want to tell Clearsilver to use it also to avoid buffering problems. It also is important if you are running as an apache module, or if your python code is grabbing the python stdout.
 
 `STRING:urlEscape(STRING:a_string)`<br>
-space -> +, other things to %XX
+Converts a string into a URL-escaped string, by converting space to +, and specific characters to the %XX.
 
 `STRING:urlUnescape(STRING:a_string)`<br>
-+ -> space, %XX back to character
+Converts a string from a URL-escaped form into a normal form.
 
 `STRING:htmlEscape(STRING:a_string)`<br>
-" to &quot; and > to &gt; and similar conversions
+Converts a string into a properly html-escaped string. For example, by converting `"` to `&quot;` and `>` to `&gt;`
 
 `STRING:text2html(STRING:a_string)`<br>
 Parses plain text and attempts to make it nicely turn into HTML. It tries to find paragraph boundaries and make them <p>, and turn URLs into links, etc.
