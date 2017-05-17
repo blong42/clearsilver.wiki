@@ -17,10 +17,12 @@ $hdf->setValue(STRING:$hdfpath,STRING:new_value)
 #    function to determine the order.
 $hdf->sortObj(STRING:$sort_function_name)
 
-# getObj() allows you to retrieve the HDF object which represents the HDF subtree ad the named $hdfpath.
+# getObj() allows you to retrieve the HDF object which represents the HDF subtree ad
+#      the named $hdfpath.
 $hdf->getObj(STRING:$hdfpath)
 
-# objName() retrieves the name of the current HDF node. The name only includes the current level.
+# objName() retrieves the name of the current HDF node. The name only includes the
+#      current level.
 my $str_name = $hdf->objName();
 
 # Here is a sample code snippit:
