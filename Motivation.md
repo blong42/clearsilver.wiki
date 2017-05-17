@@ -16,4 +16,4 @@ The inspiration for ClearSilver, CS/HDF, has been in use on a major web applicat
 
 ## Who Designed and Built Clearsilver?
 
-Clearsilver was written by Brandon Long, and was originally used by [Neotonic Software Corporation](https://en.wikipedia.org/wiki/Neotonic_Software), acquired by Google in 2003. Many of the concepts behind Clearsilver came from a previous closed-source template engine known as CS/HDF, written by Scott Shambarger, Paul Clegg, and John Cwikla at onelist.com and egroups.com. 
+Clearsilver was written by Brandon Long, and was originally used by [Neotonic Software Corporation](https://en.wikipedia.org/wiki/Neotonic_Software), acquired by Google in 2003. Many of the concepts behind Clearsilver came from a previous closed-source template engine known as CS/HDF, written by Scott Shambarger, Paul Clegg, and John Cwikla at onelist.com and egroups.com, which is now [Yahoo Groups](http://groups.yahoo.com).
