@@ -2,17 +2,13 @@
 
 ### class HDF_DATASET:
 
-These functions are used to read and write individual data elements to and from the HDF dataset. You must provide a default value of the proper type.
-
 ```python
   def getIntValue(STRING:hdf_var_name,INT:default_value): INT
   def getValue(STRING:hdf_var_name,STRING:default_value): STRING
   def setValue(STRING:hdf_var_name,STRING:value)
 ```
 
-These functions are used to read and write chunks of HDF data from strings or files. Remember that since extra HDF information such as comments are not kept in the dataset, using readFile() and then writeFile() will basically result in a nicely formatted output file without comments.
-
-You can generate HDF output in three different formats or styles. They all read in the same way. writeFile() will dump a nicely formatted file with {} nesting and proper indention. writeString() will create the most compact representation by using {} nesting, but eliminates all unnecessary whitespace. This is generally used for rendering HDF for storage into a database or other small data location. dump() writes out the fully qualified HDF path for every element (i.e. A.B.C=1), and is generally used to make certain configuration files or output dumps easy to read and use.
+These functions are used to read and write individual data elements to and from the HDF dataset. You must provide a default value of the proper type.
 
 ```python
   def readFile(STRING:filename)
@@ -22,6 +18,9 @@ You can generate HDF output in three different formats or styles. They all read 
   def dump():STRING
 ```
 
+These functions are used to read and write chunks of HDF data from strings or files. Remember that since extra HDF information such as comments are not kept in the dataset, using readFile() and then writeFile() will basically result in a nicely formatted output file without comments.
+
+You can generate HDF output in three different formats or styles. They all read in the same way. writeFile() will dump a nicely formatted file with {} nesting and proper indention. writeString() will create the most compact representation by using {} nesting, but eliminates all unnecessary whitespace. This is generally used for rendering HDF for storage into a database or other small data location. dump() writes out the fully qualified HDF path for every element (i.e. A.B.C=1), and is generally used to make certain configuration files or output dumps easy to read and use.
 
 ```python
   def getObj(STRING:hdf_name): HDF_DATASET
