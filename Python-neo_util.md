@@ -1,8 +1,5 @@
-MODULE neo_util
-
 ```python
 # neo_util module
-
 
 def escape(STRING:src,CHAR:prefix,STRING:string_of_chars): STRING
 def unescape(STRING:src,CHAR:prefix) : STRING
