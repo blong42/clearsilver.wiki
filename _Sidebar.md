@@ -30,3 +30,6 @@
 [[Tools]]<br>
 ..[[odb.py]]<br>
 [[Success Stories]]<br>
+Comparisons<br>
+..[[vs XSLT]]<br>
+..[[vs PHP]]<br>
