@@ -1,6 +1,7 @@
-## MODULE neo_cs
 
 ```python
+# neo_cs module
+
 def CS(): CS_OBJECT
     """Instantiates a CS_OBJECT directly. If you use the CGI Kit, 
        it handles this detail for you."""
