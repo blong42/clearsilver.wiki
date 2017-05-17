@@ -1,7 +1,7 @@
 
 ```perl
 ########################
-ClearSilver::HDF
+# ClearSilver::HDF
 
 $hdf = ClearSilver::HDF->new()         # creates a new HDF dataset object.
 $hdf->readFile(STRING:$filename)       # reads the contents of an on-disk HDF dataset into the current HDF object.
@@ -48,8 +48,8 @@ $hdf->objChild();
 $hdf->objNext();
 $hdf->getChild();
 
-#############################################################
-Clearsilver::CS
+###############################
+# Clearsilver::CS
 
 # CS->new() creates a new ClearSilver template rendering context. You should 
 #       have already created and populated an HDF dataset which you provide as 
