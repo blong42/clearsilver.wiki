@@ -13,3 +13,16 @@
 ..[[CGI Kit]]<br>
 ....[[Config Vars]]<br>
 ..[[FAQ]]<br>
+
+****
+
+[[API]]<br>
+..[[C|C API]]<br>
+..[[Python|Python API]]<br>
+..[[Perl|Perl API]]<br>
+..[[Java|Java API]]<br>
+
+****
+
+[[Tools]]<br>
+..[[odb.py]]<br>
