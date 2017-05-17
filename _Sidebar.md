@@ -1,7 +1,6 @@
 [[Home]]<br>
 [[Overview]]<br>
 [Discussion](https://groups.yahoo.com/neo/groups/clearsilver/conversations/messages) @ Yahoo Groups<br>
-[[Notable Users]]<br>
 
 ****
 
@@ -31,3 +30,4 @@
 
 [[Tools]]<br>
 ..[[odb.py]]<br>
+[[Success Stories]]<br>
