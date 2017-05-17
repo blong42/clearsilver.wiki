@@ -1,11 +1,9 @@
 [[Home]]<br>
-[[Overview]]<br>
-[[Motivation]]<br>
 [Discussion](https://groups.yahoo.com/neo/groups/clearsilver/conversations/messages) @ Yahoo Groups<br>
 
 ****
 
-
+[[Overview]]<br>
 ..[[HDF Dataset]]<br>
 ..[[Template Syntax]]<br>
 ....[[Expressions]]<br>
@@ -14,7 +12,7 @@
 ..[[CGI Kit]]<br>
 ....[[Config Vars]]<br>
 ..[[FAQ]]<br>
-
+[[Motivation]]<br>
 ****
 
 [[API]]<br>
