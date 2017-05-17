@@ -20,11 +20,7 @@ Converts a string into a properly html-escaped string. For example, by convertin
 Parses plain text and attempts to make it nicely turn into HTML. It tries to find paragraph boundaries and make them, and turn URLs into links, etc.
 
 `IgnoreEmptyFormVars(INT:enable)`<br>
-Causes form variables equal to the empty string not to be placed in the HDF dataset. For example:
-```
-/mycgi.py?foo=&bar=1
-```
-If you set this setting, foo will not appear in Query.foo, if you don't set this setting, it will appear as the empty string.
+Causes form variables equal to the empty string not to be placed in the HDF dataset. For example, given the URL `/mycgi.py?foo=&bar=1`, if you set this setting, `foo` will not appear in `Query.foo`, if you don't set this setting, it will appear as the empty string.
 
 `exportDate(HDF:dataset,STRING:hdf_path_prefix, STRING:timezone_name, INT:time_t)`<br>
 Exports a time_t date value into HDF in a structured form so you can render it into a webpage later.
