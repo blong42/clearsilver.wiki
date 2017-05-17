@@ -22,6 +22,7 @@
 ..[[Perl|Perl API]]<br>
 ..[[Java|Java API]]<br>
 ..[[C#|CSharp API]]<br>
+..[[Ruby|Ruby API]]<br>
 
 ****
 
