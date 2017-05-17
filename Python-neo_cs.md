@@ -1,10 +1,9 @@
 ## MODULE neo_cs
 
-`neo_cs:CS()`<br>
-
-Instantiates a CS_OBJECT directly. If you use the CGI Kit, it handles this detail for you.
-
 ```python
+def CS():
+    "Instantiates a CS_OBJECT directly. If you use the CGI Kit, it handles this detail for you."
+
 class CS_OBJECT:
     def parseFile(STRING:filename):
         "parses a CS template file and adds it to the parse syntax tree."
