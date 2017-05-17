@@ -13,7 +13,7 @@ Here are some examples of websites and applications built using ClearSilver. The
 * Discogs - Discogs is a user-built database containing information on artists, labels, and their recordings. (Python)
 * Google Groups - For many years Google Groups used Clearsilver (C++/Python), current state is unknown.
 
-* Orkut - Google's social networking site uses ClearSilver. (Java)
+* Orkut - Google's now defunkt social networking site used ClearSilver. (Java)
 
 ### Applications
 
