@@ -3,8 +3,8 @@ This section documents the Python interface to Clearsilver. For the most part, t
 There is only one python module actually built with ClearSilver (neo_cgi), but it mimics two other modules (neo_cs & neo_util). We currently use this because we want to share some functionality between the three modules, and doing this with Python is very annoying. It would be nice to be able to get access to the dynamic loading handle so I could just make my own references to the functions I want, but Python recommends this annoying mechanism of #defines and arrays of function pointers hidden in Python objects.
 
 ## Examples
-* [[Python Simple Examples]
-* [[Python CSPage Examples]
+* [[Python Simple Examples]]
+* [[Python CSPage Examples]]
 
 ## API Reference
 
