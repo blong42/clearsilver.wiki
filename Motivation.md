@@ -14,3 +14,6 @@ ClearSilver offers power through simplicity. Whereas XSLT requires multiple file
 
 The inspiration for ClearSilver, CS/HDF, has been in use on a major web application installation, with tens of millions of users and page views per day. This site constantly had code migrating from Python to C without template changes, went through 3 major presentation changes with few changes to the underlying application code, has supported over 14 countries and languages, and has simultaneously hosted separate user-interfaces off the same codebase (WAP, and two very different HTML versions).
 
+## Who Designed and Built Clearsilver?
+
+Clearsilver was written by Brandon Long, and was originally used by [Neotonic Software Corporation](https://en.wikipedia.org/wiki/Neotonic_Software), acquired by Google in 2003. Many of the concepts behind Clearsilver came from a previous closed-source template engine known as CS/HDF, written by Scott Shambarger, Paul Clegg, and John Cwikla at onelist.com and egroups.com. 
