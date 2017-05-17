@@ -1,4 +1,5 @@
 
+Only a [basic wrapper](https://github.com/blong42/clearsilver/tree/master/csharp) has been created for C#. 
 
 ```csharp
 
