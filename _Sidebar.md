@@ -1,4 +1,5 @@
 [[Home]]<br>
+[[Motivation]]<br>
 [Discussion](https://groups.yahoo.com/neo/groups/clearsilver/conversations/messages) @ Yahoo Groups<br>
 
 ****
@@ -12,7 +13,6 @@
 ..[[CGI Kit]]<br>
 ....[[Config Vars]]<br>
 ..[[FAQ]]<br>
-[[Motivation]]<br>
 ****
 
 [[API]]<br>
