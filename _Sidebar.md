@@ -1,5 +1,6 @@
 [[Home]]<br>
 [[Motivation]]<br>
+[License](https://github.com/blong42/clearsilver/blob/master/LICENSE)<br>
 [Discussion](https://groups.yahoo.com/neo/groups/clearsilver/conversations/messages) @ Yahoo Groups<br>
 
 [[Clearsilver cs XSLT|vs XSLT]]<br>
