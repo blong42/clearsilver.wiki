@@ -51,12 +51,29 @@ Because APIs for HDF support reading and writing files in these formats, HDF can
 
 When a ClearSilver template is rendering, it can reference specific variables in the dataset or iterate over all of the elements at a specific point in the dataset hierarchy. For example, a CS template which was rendering the HDF dataset above might iterate over Page.Menu, rendering each menu item's .Name and .URL elements.
 
-There are a few more important elements of the HDF file syntax.
+### Attributes
+
+Any HDF Node can carry attributes along with it. An attribute is of the form `[key=value, ...]` and occurs immediately after the hdf node name. In practice this has mostly been used to support internationlization tools, by marking translatable strings in HDF with `[lang]`.
+
+```
+Images {
+      top {
+	height [type=num] = 512
+	width [type=num] = 512
+	url [url] = /img/loc/top.gif
+	alt [lang, lang=en, desc="The end of \n the world?"] = ClearSilver Rocks!
+      }
+    }
+```
+
+### Copy Subtree
 
 A name can copy the contents of another name by using a colon instead of an equals sign. For example,
 `Page.Name : Page.Menu.0.Name`
 
 This means that `Page.Name` is the same as `Page.Menu.0.Name`. Note that `Page.Menu.0.Name` has to be defined before you can copy it into `Page.Name`.
+
+### Multi-Line Strings
 
 A name can be set to a multi-line string value. This uses a syntax similar to standard UNIX shell/Perl syntax. For example:
 
