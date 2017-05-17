@@ -39,7 +39,8 @@ This returns the root level of the dataset.
   def copy(STRING:name,HDF_DATASET:src_dataset)
 ```
 
-This will copy the source dataset into the named location in the destination dataset. (i.e. the object you're calling copy on)
+This will copy the source dataset into the named location in the destination 
+dataset. (i.e. the object you're calling copy on)
 
 ```
   def removeTree(STRING:hdf_path)
@@ -65,15 +66,11 @@ This is something like a UNIX symlink. It points the HDF source node name at the
   def setAttr(STRING:hdf_node_name,STRING:attr_name,STRING:attr_value)
 ```
 
-    These functions allow you to access the attributes which
-    can be attached to any HDF node.  getAttrs returns a list
-    of attributes present on a node in the form
-    [(name1,value1),(name2,value2),...].
+These functions allow you to access the attributes which can be attached to any HDF node.  getAttrs returns a list of attributes present on a node in the form `[(name1,value1),(name2,value2),...]`.
 
-    `setAttr` allows you to set an attribute on that node.
+`setAttr` allows you to set an attribute on that node.
 
-    You should checkout the HDF dataset documentation to get a 
-    more thorough description of attributes. 
+You should checkout the HDF dataset documentation to get a more thorough description of attributes. 
 
 ```
   def child(): HDF_DATASET
