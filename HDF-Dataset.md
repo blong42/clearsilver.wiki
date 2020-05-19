@@ -10,6 +10,7 @@ Page.Menu.0 = Home
 Page.Menu.1 = Preferences
 Page.Menu.2 = Help
 Page.Menu.3 = Support
+
 # The second is a nested elements scheme:
 Page {
   Name = My Index
